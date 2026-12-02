@@ -129,10 +129,11 @@ Free PNG use requires attribution with a link back to Icons8. See the [Icons8 li
 
 ### Download limit
 
-Paid downloads are limited to 100 per hour and 1000 per day for each account, icons and
-illustrations together. A refused call returns `retry_after_seconds` and names the free format that
-still works. Each plan also has its own download allowance for icon SVG and Lottie. When it is spent,
-the tool returns `limit_exhausted` with a free alternative. `account_info` shows what is left.
+Paid downloads are limited to 100 per hour and 1000 per week for each account, icons and
+illustrations together. The week runs from Monday 00:00 UTC to the next Monday. A refused call
+returns `retry_after_seconds` and names the free format that still works. Each plan also has its own
+download allowance for icon SVG and Lottie. When it is spent, the tool returns `limit_exhausted`
+with a free alternative. `account_info` shows what is left.
 
 ---
 
@@ -219,7 +220,7 @@ unlocks it. If you subscribed after connecting, sign in again, then ask for SVG 
 
 **A paid call was refused. What now?**  
 Read `account_info`. The refusal names a free format that still works, and `retry_after_seconds`
-tells you when the hourly or daily limit lifts.
+tells you when the hourly or weekly limit lifts.
 
 **Do I need Node.js or `npx mcp-remote`?**  
 No. The server speaks Streamable HTTP, so your client connects to it directly. An older
