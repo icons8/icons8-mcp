@@ -241,6 +241,10 @@ catalog has styles such as [3D Casual Life](https://icons8.com/illustrations/sty
 [Cherry](https://icons8.com/illustrations/styles/cherry?utm_source=github&utm_campaign=mcp) and
 [3D Stickle](https://icons8.com/illustrations/styles/3d-stickle?utm_source=github&utm_campaign=mcp).
 
+## License
+
+The files in this repository are licensed under [Apache-2.0](LICENSE). The license does not cover the MCP server itself, or the icons and illustrations it returns: those stay under the [Icons8 license](https://icons8.com/license?utm_source=github&utm_campaign=mcp) and Icons8 terms.
+
 ## Credits
 - [Product Hunt “Product of the Day” launch recognition](https://www.producthunt.com/products/icons8?launch=icons8-mcp-server).
 - © Icons8 — terms, privacy and support links are on [icons8.com](https://icons8.com/?utm_source=github&utm_campaign=mcp).
