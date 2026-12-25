@@ -1,6 +1,6 @@
 # Icons8 MCP server
 
-Icons8 MCP Server gives AI coding environments access to the [Icons8](https://icons8.com/icons?utm_source=github&utm_campaign=mcp) icon catalog (420,000+ icons in 130+ design styles) and to [Ouch illustrations](https://icons8.com/illustrations?utm_source=github&utm_campaign=mcp) (110,000+ illustrations in 340+ styles). Connect Claude, Cursor, Windsurf, VS Code, Codex or any MCP host, sign in once, and search the catalogs, preview artwork for free, or download SVG, Lottie and animated formats with a paid plan.
+Icons8 MCP server for design: your AI agent gets the best premium icons, 420,000+ icons in 130+ design styles from the [Icons8](https://icons8.com/icons?utm_source=github&utm_campaign=mcp) catalog, plus [Ouch illustrations](https://icons8.com/illustrations?utm_source=github&utm_campaign=mcp) (110,000+ illustrations in 340+ styles). Connect Claude, Cursor, Windsurf, VS Code, Codex or any MCP host, sign in once, and search the catalogs, preview artwork for free, or download SVG, Lottie and animated formats with a paid plan.
 
 The server is listed in the official MCP Registry as `com.icons8/icons8`.
 
